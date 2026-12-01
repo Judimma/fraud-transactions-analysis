@@ -1,5 +1,9 @@
 # Fraud Transactions Dashboard
 
-This folder contains visual outputs from the Fraud Transactions Analytics project.
+## Page 1: Fraud Overview
 
-Dashboard screenshots will be added here.
+![Fraud Dashboard Page 1](dash%201.png)
+
+## Page 2: Fraud Patterns and Wallet Depletion
+
+![Fraud Dashboard Page 2](dash%202.png)
