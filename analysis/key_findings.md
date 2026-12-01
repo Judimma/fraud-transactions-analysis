@@ -23,9 +23,15 @@ CASH_OUT accounts for fewer fraudulent transactions but a higher financial expos
 
 ## 3. Time-Based Fraud Risk
 
-The dashboard identifies midnight to 6 AM as an interval with an 11-times higher reported fraud risk.
+Transactions occurring between midnight and 6 AM exhibit an 11-times higher fraud rate compared with transactions occurring during the remaining hours of the day.
 
-This highlights the importance of examining transaction timing when assessing fraud exposure.
+This finding highlights a significant difference in fraud incidence across transaction time periods.
+
+### Business Implications
+
+- Strengthen monitoring during the midnight–6 AM window.
+- Investigate unusual overnight transaction behaviour.
+- Evaluate whether additional transaction verification is warranted during higher-risk periods.
 
 ## 4. Wallet Depletion
 
