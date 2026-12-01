@@ -40,4 +40,4 @@ Translate transaction patterns into practical insights that can help organisatio
 
 ## 7. Data Disclaimer
 
-This project uses simulated data. Findings are illustrative and should not be interpreted as evidence of actual financial fraud.
+This project used simulated data. Findings are illustrative and should not be interpreted as evidence of actual financial fraud.
