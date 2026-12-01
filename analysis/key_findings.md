@@ -3,28 +3,62 @@
 
 ## Project: Fraud Transactions Analytics
 
-### 1. Transaction Patterns
-Investigation of transaction characteristics to understand differences between potentially fraudulent and legitimate transactions.
+## 1. Financial Exposure
 
-### 2. Fraud Exposure
-Assessment of the distribution and financial exposure associated with transactions flagged as fraudulent.
+- Fraud value: TZS 461 million.
+- Fraud transactions: 710.
+- Fraud rate: 1.18%.
+- Fraud value share: 5.32%.
 
-### 3. Transaction Behaviour
-Examination of transaction channels, amounts, frequency and other behavioural indicators.
+Fraud represents a relatively small proportion of transaction volume but a disproportionately larger share of total transaction value.
 
-### 4. Risk Concentration
-Identification of transaction segments that may require closer monitoring and investigation.
+## 2. Transaction Type Analysis
 
-### 5. Business Implications
-The analysis aims to support:
+- SEND_MONEY: 440 fraudulent transactions.
+- CASH_OUT: 270 fraudulent transactions.
+- CASH_OUT: approximately TZS 290 million in fraud value.
+- SEND_MONEY: approximately TZS 170 million in fraud value.
 
-- Better fraud-monitoring priorities.
-- More effective transaction screening.
-- Identification of unusual transaction behaviour.
-- Improved allocation of investigation resources.
+CASH_OUT accounts for fewer fraudulent transactions but a higher financial exposure.
 
-## Conclusion
+## 3. Time-Based Fraud Risk
 
-The objective is not simply to count fraudulent transactions, but to understand where potential risks concentrate and what organisations can do about them.
+The dashboard identifies midnight to 6 AM as an interval with an 11-times higher reported fraud risk.
 
-**Note:** Specific findings and recommendations will be added after validating the actual dataset and analytical results.
+This highlights the importance of examining transaction timing when assessing fraud exposure.
+
+## 4. Wallet Depletion
+
+The dashboard reports:
+- Drained Share of Fraud Rate: 54.5%.
+- Fraud Share of Drained: 20.8%.
+
+These measures require their underlying calculation definitions for full interpretation.
+
+## 5. Fraud Categories
+
+The analysis examines four fraud categories:
+
+- Mule Cash Out
+- SIM Swap Takeover
+- Social Engineering Scam
+- Structuring / Agent Collusion
+
+The dashboard compares fraud transactions and drained frauds across these categories.
+
+## 6. Business Implications
+
+The analysis highlights areas for further investigation:
+
+- Review high-value CASH_OUT activity.
+- Examine overnight transaction monitoring.
+- Investigate patterns associated with wallet depletion.
+- Assess fraud exposure across different fraud categories.
+- Prioritise suspicious transaction segments for investigation.
+
+## Data Disclaimer
+
+This project uses simulated financial transaction data for educational and portfolio demonstration purposes. It does not represent actual financial institution records or real customer transactions.
+
+
+
